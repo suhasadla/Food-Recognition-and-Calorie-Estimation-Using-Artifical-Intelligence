@@ -1,0 +1,2 @@
+# Food-Recognition-and-Calorie-Estimation-Using-Artifical-Intelligence
+An AI-powered system that identifies food items from images and automatically estimates their calorie content. It uses deep learning for food detection/classification, portion-size estimation, and nutrition-database lookup to deliver accurate meal calorie predictions. Ideal for diet tracking, fitness apps, and smart health applications.
